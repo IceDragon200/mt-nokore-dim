@@ -1,8 +1,6 @@
-# NoKore Mods
+# NoKore Dimension/Worldgen Mods
 
-These are mods for NoKore styled games, they try to close to no depedency on 'core' or 'default' features.
-
-Most of these are copies or rewrites of minetest_game mods.
+Welcome to the NoKore Dimension or Worldgen mods.
 
 ## Mod Convention
 
@@ -16,6 +14,12 @@ Most of these are copies or rewrites of minetest_game mods.
 
 ## Goal
 
-The goal of the NoKore mods project is to create a framework and base for building games in minetest, mods will attempt to be granular allowing players and developers alike to build their own experience.
+The goal of the NoKore mods project is to create a framework and base for building games in luanti, mods will attempt to be granular allowing players and developers alike to build their own experience.
 
 For example nodes are decoupled from their worldgen and biomes, instead nokore provides various biome mods that will build upon the world mod's nodes
+
+## Related
+
+* [NoKore Mods](https://github.com/IceDragon200/mt-nokore-mods) - If you're interested in NoKore's feature mods
+* [NoKore Dimension/Worldgen Mods](https://github.com/IceDragon200/mt-nokore-dim) - You are here.
+* [NoKore Service Mods](https://github.com/IceDragon200/mt-nokore-srv) - Contains the NoKore service modules, these provide various utilties used by other mods such as entity walkover callbacks.
