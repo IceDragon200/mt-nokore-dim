@@ -2,6 +2,18 @@
 
 Welcome to the NoKore Dimension or Worldgen mods.
 
+## Requirements
+
+* [Foundation](https://github.com/IceDragon200/mt-foundation)
+
+### Choose your Prelude
+
+Preludes are small mods that preconfigure NoKore and related mods for specific games.
+
+You are free to fork and rewrite the preludes to your liking if you want to customize things.
+
+* [Minetest Game](https://github.com/IceDragon200/mtg-nokore_prelude)
+
 ## Mod Convention
 
 * `nokore_world_*`
